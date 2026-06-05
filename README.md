@@ -17,17 +17,17 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-origi
 
 <img
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "CSS"
+title = "CSS"
 width = "30px"
 style = "padding-right: 10px;"
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
- />
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "JAVA"
+title = "JAVA"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
@@ -35,8 +35,8 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-origina
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "CPP"
+title = "CPP"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" 
@@ -44,32 +44,32 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cpluspl
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "SPRING"
+title = "SPRING"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "MYSQL"
+title = "MYSQL"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "SQLITE"
+title = "SQLITE"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
 
 <img 
 align = "left"
-alt = "HTML"
-title = "HTML"
+alt = "FEDORA"
+title = "FEDORA"
 width = "30px"
 style = "padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-plain.svg" />
@@ -78,32 +78,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-pla
 <br/>
           
 ### 📊 Estatísticas  
-<img 
-align = "left"
-alt = "GitHub Stats"
-height = "200px"
-style = "padding-right: 10px;"
-src="https://github-readme-stats.vercel.app/api?username=cristianmenezes&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" />
+<img align="left" alt="GitHub Stats" height="200" style="padding-right: 10px;" src="https://github-readme-stats-lake-one-37.vercel.app/api?username=cristianmenezes&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" />
 
 
-<img 
-align = "left"
-alt = "GitHub Stats"
-height = "200px"
-style = "padding-right: 10px;"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=cristianmenezes&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" />
-
-
-
-
-
-
-
-
-          
-             
-
-
-
-
-
+<img align="left" alt="GitHub Stats" height="200" style="padding-right: 10px;" src="https://github-readme-stats-lake-one-37.vercel.app/api/top-langs/?username=cristianmenezes&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" />
